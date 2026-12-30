@@ -1,0 +1,17 @@
+# Raw and generated datasets
+/raw/
+/clean/
+
+# Jupyter, macOS and Python clutter
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+__pycache__/
+.venv/
+venv/
+
+# Local secrets and duplicate upload folders
+.env
+.env.*
+github_upload/
+github_simple/
